@@ -335,7 +335,7 @@ header.header.fixed {
     line-height: 166.667%;
 }
 .popular .text .action .btn.btn-popular:hover{
-    background-color: #FFB900;;
+    background-color: #FFB900;
 }
 /*FEEDBACK*/
 .feedback {
@@ -506,6 +506,10 @@ header.header.fixed {
     background: #FFF;
 
 }
+.blog .desc-contain{
+    margin-right: 30px;
+    margin-bottom: 10px;
+}
 .blog .blog-container .blog-items:hover{
     box-shadow: 0 16px 32px 0 rgba(0, 0, 0, 0.05);
 }
@@ -631,4 +635,192 @@ header.header.fixed {
     font-weight: 400;
     line-height: 185.714%;
     margin-top: 28px;
+}
+.table-container 
+ .container {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+   .table-container  h1 {
+      font-size: 28px;
+      margin-bottom: 5px;
+    }
+  .table-container   p.subtitle {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+   .table-container  table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+   .table-container  thead {
+      background-color: #f5f5f5;
+    }
+  .table-container   th, td {
+      padding: 14px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+    }
+ .table-container    th:first-child, td:first-child {
+      text-align: left;
+    }
+  .table-container   tr:last-child td {
+      border-bottom: none;
+    }
+  .table-container   .check {
+      color: green;
+      font-size: 18px;
+    }
+ .table-container    .cross {
+      color: red;
+      font-size: 18px;
+    }
+
+    .table-container {
+        margin: 150px 0px;
+    }
+
+.price {
+    margin: 100px 0px;
+}
+.price h1{
+    color: #171100;
+    font-family: Sen;
+    font-size: 3.8rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 126.316%;
+    letter-spacing: -0.76px;
+}
+.price desc{
+    color: #BFBCB2;
+    width: 267px;
+    font-family: Poppins;
+    font-size: 1.4rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 185.714%;
+}
+.price strong{
+    color: #171100;
+    font-family: Sen;
+    font-size: 3.0rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 122.727%;
+    padding-left: 12px;
+}
+.price .container{
+    display: flex;
+}
+.price .container {
+  display: flex;
+  justify-content: center;
+  gap: 30px; /* khoảng cách giữa các gói */
+  flex-wrap: wrap;
+}
+
+.price-items {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 30px 20px;
+  width: 300px; /* hoặc 100%/3 nếu responsive */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.price-items h1 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.price-items .desc {
+  color: #555;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.price-day {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.price-day strong {
+  font-size: 28px;
+  color: #171100;
+}
+
+.price-day .desc {
+  margin-left: 4px;
+  color: #999;
+}
+
+.price-items .tick {
+  display: block;
+  position: relative;
+  padding-left: 24px;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 6px 0;
+  color: #333;
+}
+
+.price-items .tick::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #28a745; /* xanh lá check */
+  font-weight: bold;
+}
+
+/* Nút dùng thử / liên hệ */
+.price-items button,
+.price-items .btn {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  background: #f1f1f1;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Highlight gói Pro */
+.price-items:nth-child(2) {
+  border: 2px solid #2a6df4; /* xanh dương */
+  box-shadow: 0 0 10px rgba(42,109,244,0.1);
+  position: relative;
+}
+
+.price-items:nth-child(2)::before {
+  content: "Most Popular";
+  position: absolute;
+  top: -12px;
+  background: #2a6df4;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .price-items {
+    width: 100%;
+  }
 }
